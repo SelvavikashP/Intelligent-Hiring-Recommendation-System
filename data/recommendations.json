@@ -1,0 +1,174 @@
+{
+  "recommendations": [
+    {
+      "resume_preview": "SIBY R \r\n Siby R | LinkedIn  siby369  91+ 6385256464   sibyraj369@gmail.com  siby369|Codolio \r\n \r\n  CAREER OBJECTIVE  \r\nAspiring software developer with a strong foundation in programming, data struct...",
+      "skills": [
+        "Android",
+        "C",
+        "Css",
+        "Data Science",
+        "Express",
+        "Git",
+        "Github",
+        "Html",
+        "Java",
+        "Javascript",
+        "Linux",
+        "Mongodb",
+        "Python",
+        "R",
+        "Sql"
+      ],
+      "recommendations": [
+        {
+          "role": "Cloud Engineer",
+          "confidence": 0.23531145109417825
+        },
+        {
+          "role": "DevOps Engineer",
+          "confidence": 0.2066141524252595
+        },
+        {
+          "role": "QA Automation Engineer",
+          "confidence": 0.20221273023437322
+        }
+      ]
+    },
+    {
+      "resume_preview": "SIBY R \r\n Siby R | LinkedIn  siby369  91+ 6385256464   sibyraj369@gmail.com  siby369|Codolio \r\n \r\n  CAREER OBJECTIVE  \r\nAspiring software developer with a strong foundation in programming, data struct...",
+      "skills": [
+        "Android",
+        "C",
+        "Css",
+        "Data Science",
+        "Express",
+        "Git",
+        "Github",
+        "Html",
+        "Java",
+        "Javascript",
+        "Linux",
+        "Mongodb",
+        "Python",
+        "R",
+        "Sql"
+      ],
+      "recommendations": [
+        {
+          "role": "Data Scientist",
+          "confidence": 0.35827593207235553
+        },
+        {
+          "role": "DevOps Engineer",
+          "confidence": 0.22986196920927124
+        },
+        {
+          "role": "Full Stack Developer",
+          "confidence": 0.19645852160016072
+        }
+      ]
+    },
+    {
+      "resume_preview": "SIBY R \r\n Siby R | LinkedIn  siby369  91+ 6385256464   sibyraj369@gmail.com  siby369|Codolio \r\n \r\n  CAREER OBJECTIVE  \r\nAspiring software developer with a strong foundation in programming, data struct...",
+      "skills": [
+        "Android",
+        "C",
+        "Css",
+        "Data Science",
+        "Express",
+        "Git",
+        "Github",
+        "Html",
+        "Java",
+        "Javascript",
+        "Linux",
+        "Mongodb",
+        "Python",
+        "R",
+        "Sql"
+      ],
+      "recommendations": [
+        {
+          "role": "QA Automation Engineer",
+          "confidence": 0.2836749006590837
+        },
+        {
+          "role": "Cloud Engineer",
+          "confidence": 0.22322900275101842
+        },
+        {
+          "role": "Machine Learning Engineer",
+          "confidence": 0.19347983661128587
+        }
+      ]
+    },
+    {
+      "resume_preview": "SIBY R \r\n Siby R | LinkedIn  siby369  91+ 6385256464   sibyraj369@gmail.com  siby369|Codolio \r\n \r\n  CAREER OBJECTIVE  \r\nAspiring software developer with a strong foundation in programming, data struct...",
+      "skills": [
+        "Android",
+        "C",
+        "Css",
+        "Data Science",
+        "Express",
+        "Git",
+        "Github",
+        "Html",
+        "Java",
+        "Javascript",
+        "Linux",
+        "Mongodb",
+        "Python",
+        "R",
+        "Sql"
+      ],
+      "recommendations": [
+        {
+          "role": "Data Scientist",
+          "confidence": 0.2524968409486299
+        },
+        {
+          "role": "Backend Developer",
+          "confidence": 0.2369522972146114
+        },
+        {
+          "role": "Machine Learning Engineer",
+          "confidence": 0.22538363231338798
+        }
+      ]
+    },
+    {
+      "resume_preview": "SIBY R \r\n Siby R | LinkedIn  siby369  91+ 6385256464   sibyraj369@gmail.com  siby369|Codolio \r\n \r\n  CAREER OBJECTIVE  \r\nAspiring software developer with a strong foundation in programming, data struct...",
+      "skills": [
+        "Android",
+        "C",
+        "Css",
+        "Data Science",
+        "Express",
+        "Git",
+        "Github",
+        "Html",
+        "Java",
+        "Javascript",
+        "Linux",
+        "Mongodb",
+        "Python",
+        "R",
+        "Sql"
+      ],
+      "recommendations": [
+        {
+          "role": "Data Scientist",
+          "confidence": 0.2337620029741111
+        },
+        {
+          "role": "Machine Learning Engineer",
+          "confidence": 0.2094412159749578
+        },
+        {
+          "role": "Cloud Engineer",
+          "confidence": 0.19616584910285115
+        }
+      ]
+    }
+  ]
+}
